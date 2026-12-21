@@ -1,15 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 44" width="880" height="44" role="img" aria-label="EOF // JES-WIN-HAC-KER">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img" aria-label="EOF // JES-WIN-HAC-KER">
   <style>
     .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .matrix { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; text-anchor: middle; user-select: none; }
     .pip { animation: pulse 2s ease-in-out infinite; }
+    .amb { animation: ambPulse 5.5s ease-in-out infinite; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes ambPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
   </style>
-  <rect x="0" y="0" width="880" height="44" fill="#050505"/>
+  <rect x="0" y="0" width="880" height="50" fill="#050505"/>
   <rect x="0" y="0" width="880" height="1" fill="#1C1C1C"/>
-  <!-- Graticule tick marks -->
-  <path d="M40 1 V6 M80 1 V4 M120 1 V6 M160 1 V4 M200 1 V6 M240 1 V4 M280 1 V6 M320 1 V4 M360 1 V6 M400 1 V4 M440 1 V8 M480 1 V4 M520 1 V6 M560 1 V4 M600 1 V6 M640 1 V4 M680 1 V6 M720 1 V4 M760 1 V6 M800 1 V4 M840 1 V6" stroke="#2A2A2A" stroke-width="1" fill="none"/>
-  <rect x="0" y="0" width="120" height="1" fill="#FF0A1E"/>
-  <rect class="pip" x="14" y="21" width="5" height="5" fill="#FF0A1E"/>
-  <text class="mono" x="28" y="27" font-size="9.5" letter-spacing="2" fill="#888888">EOF // JES-WIN-HAC-KER</text>
-  <text class="mono" x="866" y="27" text-anchor="end" font-size="9" letter-spacing="1.8" fill="#666666">STARK HUD SUBSTRATE // 0PX</text>
+  <path d="M40 1 V4 M80 1 V6 M120 1 V4 M160 1 V6 M200 1 V4 M240 1 V6 M280 1 V4 M320 1 V6 M360 1 V4 M400 1 V6 M440 1 V8 M480 1 V6 M520 1 V4 M560 1 V6 M600 1 V4 M640 1 V6 M680 1 V4 M720 1 V6 M760 1 V4 M800 1 V6 M840 1 V4" stroke="#2A2A2A" stroke-width="1" fill="none"/>
+  <rect x="0" y="0" width="128" height="1" fill="#FF0A1E"/>
+  <rect class="pip" x="14" y="18" width="5" height="5" fill="#FF0A1E"/>
+  <text class="mono" x="28" y="24" font-size="9.5" letter-spacing="2" fill="#888888">EOF // JES-WIN-HAC-KER</text>
+  <text class="mono" x="440" y="24" text-anchor="middle" font-size="8.5" letter-spacing="1.8" fill="#555555">TELEMETRY // AUTO-SYNC 6H</text>
+  <text class="mono" x="866" y="24" text-anchor="end" font-size="9" letter-spacing="1.8" fill="#666666">STARK HUD SUBSTRATE // 0PX</text>
+  <g class="matrix">
+        <text class="amb" style="animation-delay:0.60s" x="20" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:4.42s" x="44" y="42" fill="#1C1F26">┼</text>
+    <text class="amb" style="animation-delay:3.92s" x="68" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:3.76s" x="92" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:1.20s" x="116" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:0.55s" x="140" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:2.25s" x="164" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:3.40s" x="188" y="42" fill="#1C1F26">║</text>
+    <text class="amb" style="animation-delay:1.99s" x="212" y="42" fill="#1C1F26">╝</text>
+    <text class="amb" style="animation-delay:4.90s" x="236" y="42" fill="#1C1F26">╝</text>
+    <text class="amb" style="animation-delay:4.03s" x="260" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:3.62s" x="284" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:2.79s" x="308" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:1.44s" x="332" y="42" fill="#1C1F26">╗</text>
+    <text class="amb" style="animation-delay:4.38s" x="356" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:0.12s" x="380" y="42" fill="#1C1F26">╝</text>
+    <text class="amb" style="animation-delay:1.82s" x="404" y="42" fill="#1C1F26">┼</text>
+    <text class="amb" style="animation-delay:0.45s" x="428" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:4.34s" x="452" y="42" fill="#1C1F26">┼</text>
+    <text class="amb" style="animation-delay:2.53s" x="476" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:1.99s" x="500" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:4.22s" x="524" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:2.56s" x="548" y="42" fill="#1C1F26">╔</text>
+    <text class="amb" style="animation-delay:2.88s" x="572" y="42" fill="#1C1F26">╗</text>
+    <text class="amb" style="animation-delay:4.09s" x="596" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:3.59s" x="620" y="42" fill="#1C1F26">┼</text>
+    <text class="amb" style="animation-delay:2.35s" x="644" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:4.42s" x="668" y="42" fill="#1C1F26">═</text>
+    <text class="amb" style="animation-delay:3.13s" x="692" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:3.37s" x="716" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:2.80s" x="740" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:2.74s" x="764" y="42" fill="#1C1F26">─</text>
+    <text class="amb" style="animation-delay:4.02s" x="788" y="42" fill="#1C1F26">┼</text>
+    <text class="amb" style="animation-delay:2.17s" x="812" y="42" fill="#1C1F26">╚</text>
+    <text class="amb" style="animation-delay:4.16s" x="836" y="42" fill="#1C1F26">╔</text>
+    <text class="amb" style="animation-delay:0.17s" x="860" y="42" fill="#1C1F26">─</text>
+  </g>
 </svg>

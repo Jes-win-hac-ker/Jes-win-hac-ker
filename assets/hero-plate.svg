@@ -1,483 +1,896 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="JESWIN — Creative Developer // Interface Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 424" width="880" height="424" role="img" aria-label="JESWIN — Creative Developer // Interface Systems">
   <style>
     .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .matrix { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; user-select: none; }
+    .matrix { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; user-select: none; text-anchor: middle; }
+    .amb { animation: ambPulse 6s ease-in-out infinite; }
+    .sp { opacity: 0; animation-duration: 7.2s; animation-timing-function: linear; animation-iteration-count: infinite; }
     .pip { animation: starkPip 2s ease-in-out infinite; }
     .scanline { animation: starkScan 6.5s linear infinite; }
+    .borderLaser { animation: laserOrbit 5.6s linear infinite; }
+    .flare { opacity: 0; animation: hullFlare 7.2s linear infinite; }
+    .gtPip { animation: graticuleTrack 8s ease-in-out infinite; }
+    .epi1 { opacity: 0; animation: epiFlash 7.2s linear infinite; }
+    .epi2 { opacity: 0; animation: epiFlash 7.2s linear infinite; animation-delay: 3.6s; }
+    @keyframes ambPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
     @keyframes starkPip {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.32; }
+      50% { opacity: 0.3; }
     }
     @keyframes starkScan {
-      0% { transform: translateY(66px); opacity: 0; }
-      8% { opacity: 0.55; }
-      88% { opacity: 0.55; }
-      100% { transform: translateY(362px); opacity: 0; }
+      0% { transform: translateY(85px); opacity: 0; }
+      8% { opacity: 0.45; }
+      88% { opacity: 0.45; }
+      100% { transform: translateY(378px); opacity: 0; }
     }
+    @keyframes laserOrbit {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -2208; }
+    }
+    @keyframes hullFlare {
+      0% { opacity: 0; }
+      1.2% { opacity: 1; }
+      4.5% { opacity: 0.55; }
+      9%, 100% { opacity: 0; }
+    }
+    @keyframes epiFlash {
+      0% { opacity: 1; }
+      3% { opacity: 0.6; }
+      7%, 100% { opacity: 0; }
+    }
+    @keyframes graticuleTrack {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(336px); }
+    }
+        @keyframes spW0{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(8.5px,0.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-2.8px,-0.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR0{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(8.5px,0.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-2.8px,-0.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp0{0%{transform:translate(0px,0px)}1.8%{transform:translate(7.2px,0.0px)}4.8%{transform:translate(-2.4px,-0.0px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW1{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(7.9px,3.3px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-2.6px,-1.1px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR1{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(7.9px,3.3px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-2.6px,-1.1px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp1{0%{transform:translate(0px,0px)}1.8%{transform:translate(6.7px,2.8px)}4.8%{transform:translate(-2.2px,-0.9px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW2{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(6.0px,6.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-2.0px,-2.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR2{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(6.0px,6.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-2.0px,-2.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp2{0%{transform:translate(0px,0px)}1.8%{transform:translate(5.1px,5.1px)}4.8%{transform:translate(-1.7px,-1.7px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW3{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(3.3px,7.9px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-1.1px,-2.6px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR3{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(3.3px,7.9px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-1.1px,-2.6px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp3{0%{transform:translate(0px,0px)}1.8%{transform:translate(2.8px,6.7px)}4.8%{transform:translate(-0.9px,-2.2px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW4{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(0.0px,8.5px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-0.0px,-2.8px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR4{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(0.0px,8.5px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-0.0px,-2.8px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp4{0%{transform:translate(0px,0px)}1.8%{transform:translate(0.0px,7.2px)}4.8%{transform:translate(-0.0px,-2.4px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW5{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-3.3px,7.9px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(1.1px,-2.6px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR5{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-3.3px,7.9px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(1.1px,-2.6px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp5{0%{transform:translate(0px,0px)}1.8%{transform:translate(-2.8px,6.7px)}4.8%{transform:translate(0.9px,-2.2px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW6{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-6.0px,6.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(2.0px,-2.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR6{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-6.0px,6.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(2.0px,-2.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp6{0%{transform:translate(0px,0px)}1.8%{transform:translate(-5.1px,5.1px)}4.8%{transform:translate(1.7px,-1.7px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW7{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-7.9px,3.3px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(2.6px,-1.1px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR7{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-7.9px,3.3px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(2.6px,-1.1px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp7{0%{transform:translate(0px,0px)}1.8%{transform:translate(-6.7px,2.8px)}4.8%{transform:translate(2.2px,-0.9px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW8{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-8.5px,0.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(2.8px,-0.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR8{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-8.5px,0.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(2.8px,-0.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp8{0%{transform:translate(0px,0px)}1.8%{transform:translate(-7.2px,0.0px)}4.8%{transform:translate(2.4px,-0.0px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW9{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-7.9px,-3.3px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(2.6px,1.1px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR9{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-7.9px,-3.3px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(2.6px,1.1px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp9{0%{transform:translate(0px,0px)}1.8%{transform:translate(-6.7px,-2.8px)}4.8%{transform:translate(2.2px,0.9px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW10{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-6.0px,-6.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(2.0px,2.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR10{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-6.0px,-6.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(2.0px,2.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp10{0%{transform:translate(0px,0px)}1.8%{transform:translate(-5.1px,-5.1px)}4.8%{transform:translate(1.7px,1.7px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW11{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-3.3px,-7.9px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(1.1px,2.6px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR11{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-3.3px,-7.9px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(1.1px,2.6px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp11{0%{transform:translate(0px,0px)}1.8%{transform:translate(-2.8px,-6.7px)}4.8%{transform:translate(0.9px,2.2px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW12{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(-0.0px,-8.5px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(0.0px,2.8px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR12{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(-0.0px,-8.5px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(0.0px,2.8px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp12{0%{transform:translate(0px,0px)}1.8%{transform:translate(-0.0px,-7.2px)}4.8%{transform:translate(0.0px,2.4px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW13{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(3.3px,-7.9px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-1.1px,2.6px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR13{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(3.3px,-7.9px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-1.1px,2.6px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp13{0%{transform:translate(0px,0px)}1.8%{transform:translate(2.8px,-6.7px)}4.8%{transform:translate(-0.9px,2.2px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW14{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(6.0px,-6.0px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-2.0px,2.0px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR14{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(6.0px,-6.0px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-2.0px,2.0px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp14{0%{transform:translate(0px,0px)}1.8%{transform:translate(5.1px,-5.1px)}4.8%{transform:translate(-1.7px,1.7px)}9.5%,100%{transform:translate(0px,0px)}}
+    @keyframes spW15{0%{opacity:0;transform:translate(0px,0px);fill:#FFFFFF}1.8%{opacity:1;transform:translate(7.9px,-3.3px);fill:#FFFFFF}4.8%{opacity:0.9;transform:translate(-2.6px,1.1px);fill:#FF0A1E}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes spR15{0%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}1.8%{opacity:1;transform:translate(7.9px,-3.3px);fill:#FF0A1E}4.8%{opacity:0.85;transform:translate(-2.6px,1.1px);fill:#FFFFFF}9.5%,100%{opacity:0;transform:translate(0px,0px);fill:#FF0A1E}}
+    @keyframes disp15{0%{transform:translate(0px,0px)}1.8%{transform:translate(6.7px,-2.8px)}4.8%{transform:translate(-2.2px,0.9px)}9.5%,100%{transform:translate(0px,0px)}}
   </style>
 
   <!-- Obsidian Void Canvas -->
-  <rect x="0" y="0" width="880" height="390" fill="#050505"/>
+  <rect x="0" y="0" width="880" height="424" fill="#050505"/>
 
-  <!-- Kinetic ASCII Circuit Matrix Substrate -->
+  <!-- Exterior Kinetic ASCII Circuit Matrix (Base Layer) -->
   <g class="matrix">
-    <text x="10" y="14" fill="#1A1B1F">╩</text>
-    <text x="32" y="14" fill="#24272D">╔</text>
-    <text x="54" y="14" fill="#1A1B1F">╚</text>
-    <text x="76" y="14" fill="#1A1B1F">║</text>
-    <text x="98" y="14" fill="#1A1B1F">─</text>
-    <text x="120" y="14" fill="#24272D">╩</text>
-    <text x="142" y="14" fill="#1A1B1F">╣</text>
-    <text x="164" y="14" fill="#1E2025">╦</text>
-    <text x="186" y="14" fill="#1A1B1F">╔</text>
-    <text x="208" y="14" fill="#1A1B1F">═</text>
-    <text x="230" y="14" fill="#24272D">║</text>
-    <text x="252" y="14" fill="#1A1B1F">╦</text>
-    <text x="274" y="14" fill="#1A1B1F">╣</text>
-    <text x="296" y="14" fill="#24272D">─</text>
-    <text x="318" y="14" fill="#24272D">─</text>
-    <text x="340" y="14" fill="#1A1B1F">┼</text>
-    <text x="362" y="14" fill="#24272D">╠</text>
-    <text x="384" y="14" fill="#1A1B1F">╚</text>
-    <text x="406" y="14" fill="#1A1B1F">│</text>
-    <text x="428" y="14" fill="#1E2025">─</text>
-    <text x="450" y="14" fill="#1E2025">╝</text>
-    <text x="472" y="14" fill="#1A1B1F">╗</text>
-    <text x="494" y="14" fill="#1E2025">│</text>
-    <text x="516" y="14" fill="#1A1B1F">═</text>
-    <text x="538" y="14" fill="#1A1B1F">┼</text>
-    <text x="560" y="14" fill="#1E2025">╝</text>
-    <text x="582" y="14" fill="#1E2025">╦</text>
-    <text x="604" y="14" fill="#1A1B1F">│</text>
-    <text x="626" y="14" fill="#1E2025">─</text>
-    <text x="648" y="14" fill="#1A1B1F">╣</text>
-    <text x="670" y="14" fill="#1A1B1F">┼</text>
-    <text x="692" y="14" fill="#1E2025">╣</text>
-    <text x="714" y="14" fill="#24272D">+</text>
-    <text x="736" y="14" fill="#1E2025">╦</text>
-    <text x="758" y="14" fill="#1A1B1F">╦</text>
-    <text x="780" y="14" fill="#1A1B1F">─</text>
-    <text x="802" y="14" fill="#24272D">╔</text>
-    <text x="824" y="14" fill="#1E2025">║</text>
-    <text x="846" y="14" fill="#1A1B1F">═</text>
-    <text x="868" y="14" fill="#1A1B1F">+</text>
-    <text x="10" y="32" fill="#1E2025">┼</text>
-    <text x="32" y="32" fill="#24272D">╠</text>
-    <text x="76" y="32" fill="#121316">╝</text>
-    <text x="98" y="32" fill="#121316">╚</text>
-    <text x="164" y="32" fill="#121316">╩</text>
-    <text x="186" y="32" fill="#121316">─</text>
-    <text x="208" y="32" fill="#121316">╠</text>
-    <text x="230" y="32" fill="#121316">╩</text>
-    <text x="274" y="32" fill="#121316">╝</text>
-    <text x="340" y="32" fill="#121316">╔</text>
-    <text x="406" y="32" fill="#121316">╦</text>
-    <text x="450" y="32" fill="#121316">╩</text>
-    <text x="538" y="32" fill="#121316">╗</text>
-    <text x="560" y="32" fill="#121316">╣</text>
-    <text x="670" y="32" fill="#121316">╗</text>
-    <text x="714" y="32" fill="#121316">╔</text>
-    <text x="758" y="32" fill="#121316">╗</text>
-    <text x="824" y="32" fill="#121316">┼</text>
-    <text x="868" y="32" fill="#24272D">╠</text>
-    <text x="10" y="50" fill="#24272D">╚</text>
-    <text x="32" y="50" fill="#1A1B1F">+</text>
-    <text x="76" y="50" fill="#121316">╣</text>
-    <text x="142" y="50" fill="#121316">╚</text>
-    <text x="252" y="50" fill="#121316">╣</text>
-    <text x="318" y="50" fill="#121316">╩</text>
-    <text x="340" y="50" fill="#121316">╩</text>
-    <text x="384" y="50" fill="#121316">╝</text>
-    <text x="494" y="50" fill="#121316">╝</text>
-    <text x="538" y="50" fill="#121316">╝</text>
-    <text x="604" y="50" fill="#121316">╔</text>
-    <text x="626" y="50" fill="#121316">╦</text>
-    <text x="670" y="50" fill="#121316">╠</text>
-    <text x="758" y="50" fill="#121316">╩</text>
-    <text x="824" y="50" fill="#121316">+</text>
-    <text x="868" y="50" fill="#24272D">║</text>
-    <text x="10" y="68" fill="#24272D">│</text>
-    <text x="32" y="68" fill="#1A1B1F">─</text>
-    <text x="120" y="68" fill="#121316">╣</text>
-    <text x="164" y="68" fill="#121316">═</text>
-    <text x="186" y="68" fill="#121316">╦</text>
-    <text x="252" y="68" fill="#121316">─</text>
-    <text x="296" y="68" fill="#121316">╔</text>
-    <text x="340" y="68" fill="#121316">║</text>
-    <text x="362" y="68" fill="#121316">╠</text>
-    <text x="384" y="68" fill="#121316">╗</text>
-    <text x="472" y="68" fill="#121316">╠</text>
-    <text x="516" y="68" fill="#121316">═</text>
-    <text x="560" y="68" fill="#121316">┼</text>
-    <text x="670" y="68" fill="#121316">┼</text>
-    <text x="736" y="68" fill="#121316">║</text>
-    <text x="758" y="68" fill="#121316">╠</text>
-    <text x="780" y="68" fill="#121316">╗</text>
-    <text x="802" y="68" fill="#121316">║</text>
-    <text x="846" y="68" fill="#121316">│</text>
-    <text x="868" y="68" fill="#24272D">+</text>
-    <text x="10" y="86" fill="#1A1B1F">═</text>
-    <text x="32" y="86" fill="#24272D">╩</text>
-    <text x="142" y="86" fill="#121316">╠</text>
-    <text x="230" y="86" fill="#121316">╔</text>
-    <text x="274" y="86" fill="#121316">│</text>
-    <text x="318" y="86" fill="#121316">─</text>
-    <text x="428" y="86" fill="#121316">╚</text>
-    <text x="450" y="86" fill="#121316">╔</text>
-    <text x="538" y="86" fill="#121316">╦</text>
-    <text x="626" y="86" fill="#121316">╣</text>
-    <text x="648" y="86" fill="#121316">╗</text>
-    <text x="670" y="86" fill="#121316">═</text>
-    <text x="714" y="86" fill="#121316">═</text>
-    <text x="802" y="86" fill="#121316">═</text>
-    <text x="868" y="86" fill="#1E2025">╣</text>
-    <text x="10" y="104" fill="#1A1B1F">╚</text>
-    <text x="32" y="104" fill="#24272D">╩</text>
-    <text x="54" y="104" fill="#121316">╚</text>
-    <text x="120" y="104" fill="#121316">╝</text>
-    <text x="186" y="104" fill="#121316">╦</text>
-    <text x="252" y="104" fill="#121316">║</text>
-    <text x="296" y="104" fill="#121316">╝</text>
-    <text x="362" y="104" fill="#121316">╗</text>
-    <text x="428" y="104" fill="#121316">│</text>
-    <text x="472" y="104" fill="#121316">+</text>
-    <text x="538" y="104" fill="#121316">╗</text>
-    <text x="560" y="104" fill="#121316">═</text>
-    <text x="604" y="104" fill="#121316">╚</text>
-    <text x="670" y="104" fill="#121316">╩</text>
-    <text x="736" y="104" fill="#121316">+</text>
-    <text x="758" y="104" fill="#121316">╩</text>
-    <text x="802" y="104" fill="#121316">╔</text>
-    <text x="824" y="104" fill="#121316">╗</text>
-    <text x="868" y="104" fill="#1A1B1F">╚</text>
-    <text x="10" y="122" fill="#1E2025">─</text>
-    <text x="32" y="122" fill="#24272D">╣</text>
-    <text x="76" y="122" fill="#121316">═</text>
-    <text x="142" y="122" fill="#121316">╔</text>
-    <text x="208" y="122" fill="#121316">╗</text>
-    <text x="230" y="122" fill="#121316">╝</text>
-    <text x="340" y="122" fill="#121316">║</text>
-    <text x="384" y="122" fill="#121316">╣</text>
-    <text x="472" y="122" fill="#121316">║</text>
-    <text x="582" y="122" fill="#121316">─</text>
-    <text x="714" y="122" fill="#121316">╗</text>
-    <text x="758" y="122" fill="#121316">+</text>
-    <text x="780" y="122" fill="#121316">╠</text>
-    <text x="802" y="122" fill="#121316">+</text>
-    <text x="846" y="122" fill="#121316">+</text>
-    <text x="868" y="122" fill="#1A1B1F">│</text>
-    <text x="10" y="140" fill="#1A1B1F">║</text>
-    <text x="32" y="140" fill="#1A1B1F">╩</text>
-    <text x="76" y="140" fill="#121316">═</text>
-    <text x="120" y="140" fill="#121316">╩</text>
-    <text x="208" y="140" fill="#121316">╔</text>
-    <text x="230" y="140" fill="#121316">╚</text>
-    <text x="252" y="140" fill="#121316">╚</text>
-    <text x="274" y="140" fill="#121316">╦</text>
-    <text x="340" y="140" fill="#121316">╦</text>
-    <text x="384" y="140" fill="#121316">╦</text>
-    <text x="406" y="140" fill="#121316">╔</text>
-    <text x="450" y="140" fill="#121316">│</text>
-    <text x="560" y="140" fill="#121316">═</text>
-    <text x="670" y="140" fill="#121316">╚</text>
-    <text x="736" y="140" fill="#121316">─</text>
-    <text x="758" y="140" fill="#121316">╗</text>
-    <text x="780" y="140" fill="#121316">╩</text>
-    <text x="868" y="140" fill="#24272D">╦</text>
-    <text x="10" y="158" fill="#1E2025">╚</text>
-    <text x="32" y="158" fill="#1A1B1F">╣</text>
-    <text x="54" y="158" fill="#121316">║</text>
-    <text x="186" y="158" fill="#121316">╠</text>
-    <text x="296" y="158" fill="#121316">╩</text>
-    <text x="340" y="158" fill="#121316">+</text>
-    <text x="384" y="158" fill="#121316">╚</text>
-    <text x="406" y="158" fill="#121316">║</text>
-    <text x="428" y="158" fill="#121316">╔</text>
-    <text x="450" y="158" fill="#121316">╠</text>
-    <text x="648" y="158" fill="#121316">─</text>
-    <text x="670" y="158" fill="#121316">│</text>
-    <text x="758" y="158" fill="#121316">│</text>
-    <text x="824" y="158" fill="#121316">║</text>
-    <text x="868" y="158" fill="#1E2025">═</text>
-    <text x="10" y="176" fill="#1E2025">╗</text>
-    <text x="32" y="176" fill="#24272D">╩</text>
-    <text x="318" y="176" fill="#121316">║</text>
-    <text x="362" y="176" fill="#121316">│</text>
-    <text x="428" y="176" fill="#121316">═</text>
-    <text x="472" y="176" fill="#121316">╝</text>
-    <text x="494" y="176" fill="#121316">╣</text>
-    <text x="516" y="176" fill="#121316">╗</text>
-    <text x="538" y="176" fill="#121316">─</text>
-    <text x="560" y="176" fill="#121316">║</text>
-    <text x="582" y="176" fill="#121316">┼</text>
-    <text x="604" y="176" fill="#121316">╠</text>
-    <text x="648" y="176" fill="#121316">┼</text>
-    <text x="736" y="176" fill="#121316">│</text>
-    <text x="824" y="176" fill="#121316">┼</text>
-    <text x="868" y="176" fill="#1E2025">+</text>
-    <text x="10" y="194" fill="#24272D">╣</text>
-    <text x="32" y="194" fill="#24272D">─</text>
-    <text x="120" y="194" fill="#121316">╠</text>
-    <text x="142" y="194" fill="#121316">╝</text>
-    <text x="384" y="194" fill="#121316">┼</text>
-    <text x="406" y="194" fill="#121316">╠</text>
-    <text x="428" y="194" fill="#121316">╚</text>
-    <text x="450" y="194" fill="#121316">║</text>
-    <text x="494" y="194" fill="#121316">┼</text>
-    <text x="516" y="194" fill="#121316">+</text>
-    <text x="626" y="194" fill="#121316">╝</text>
-    <text x="648" y="194" fill="#121316">═</text>
-    <text x="758" y="194" fill="#121316">╔</text>
-    <text x="802" y="194" fill="#121316">╠</text>
-    <text x="868" y="194" fill="#1E2025">║</text>
-    <text x="10" y="212" fill="#1E2025">─</text>
-    <text x="32" y="212" fill="#1E2025">│</text>
-    <text x="54" y="212" fill="#121316">╦</text>
-    <text x="142" y="212" fill="#121316">╚</text>
-    <text x="164" y="212" fill="#121316">╔</text>
-    <text x="252" y="212" fill="#121316">─</text>
-    <text x="274" y="212" fill="#121316">╦</text>
-    <text x="340" y="212" fill="#121316">│</text>
-    <text x="362" y="212" fill="#121316">╩</text>
-    <text x="406" y="212" fill="#121316">╦</text>
-    <text x="450" y="212" fill="#121316">┼</text>
-    <text x="494" y="212" fill="#121316">╩</text>
-    <text x="516" y="212" fill="#121316">+</text>
-    <text x="604" y="212" fill="#121316">+</text>
-    <text x="648" y="212" fill="#121316">╗</text>
-    <text x="714" y="212" fill="#121316">│</text>
-    <text x="846" y="212" fill="#121316">║</text>
-    <text x="868" y="212" fill="#1A1B1F">+</text>
-    <text x="10" y="230" fill="#1E2025">╚</text>
-    <text x="32" y="230" fill="#1E2025">║</text>
-    <text x="98" y="230" fill="#121316">╠</text>
-    <text x="142" y="230" fill="#121316">║</text>
-    <text x="164" y="230" fill="#121316">╚</text>
-    <text x="186" y="230" fill="#121316">╦</text>
-    <text x="230" y="230" fill="#121316">╔</text>
-    <text x="274" y="230" fill="#121316">║</text>
-    <text x="450" y="230" fill="#121316">║</text>
-    <text x="494" y="230" fill="#121316">╩</text>
-    <text x="626" y="230" fill="#121316">─</text>
-    <text x="670" y="230" fill="#121316">║</text>
-    <text x="692" y="230" fill="#121316">║</text>
-    <text x="714" y="230" fill="#121316">─</text>
-    <text x="780" y="230" fill="#121316">║</text>
-    <text x="824" y="230" fill="#121316">╦</text>
-    <text x="868" y="230" fill="#24272D">╣</text>
-    <text x="10" y="248" fill="#1A1B1F">╚</text>
-    <text x="32" y="248" fill="#1A1B1F">+</text>
-    <text x="54" y="248" fill="#121316">╝</text>
-    <text x="76" y="248" fill="#121316">╔</text>
-    <text x="120" y="248" fill="#121316">╔</text>
-    <text x="208" y="248" fill="#121316">+</text>
-    <text x="252" y="248" fill="#121316">╔</text>
-    <text x="340" y="248" fill="#121316">╔</text>
-    <text x="362" y="248" fill="#121316">+</text>
-    <text x="450" y="248" fill="#121316">╩</text>
-    <text x="494" y="248" fill="#121316">│</text>
-    <text x="538" y="248" fill="#121316">║</text>
-    <text x="560" y="248" fill="#121316">│</text>
-    <text x="714" y="248" fill="#121316">╦</text>
-    <text x="758" y="248" fill="#121316">╦</text>
-    <text x="780" y="248" fill="#121316">─</text>
-    <text x="802" y="248" fill="#121316">│</text>
-    <text x="824" y="248" fill="#121316">║</text>
-    <text x="846" y="248" fill="#121316">═</text>
-    <text x="868" y="248" fill="#1A1B1F">╗</text>
-    <text x="10" y="266" fill="#24272D">╗</text>
-    <text x="32" y="266" fill="#1A1B1F">═</text>
-    <text x="54" y="266" fill="#121316">╠</text>
-    <text x="120" y="266" fill="#121316">╚</text>
-    <text x="450" y="266" fill="#121316">╗</text>
-    <text x="604" y="266" fill="#121316">┼</text>
-    <text x="692" y="266" fill="#121316">╔</text>
-    <text x="780" y="266" fill="#121316">║</text>
-    <text x="868" y="266" fill="#24272D">╔</text>
-    <text x="10" y="284" fill="#1E2025">+</text>
-    <text x="32" y="284" fill="#1A1B1F">╦</text>
-    <text x="76" y="284" fill="#121316">╣</text>
-    <text x="142" y="284" fill="#121316">╦</text>
-    <text x="274" y="284" fill="#121316">═</text>
-    <text x="318" y="284" fill="#121316">─</text>
-    <text x="428" y="284" fill="#121316">═</text>
-    <text x="450" y="284" fill="#121316">╝</text>
-    <text x="472" y="284" fill="#121316">│</text>
-    <text x="626" y="284" fill="#121316">╝</text>
-    <text x="714" y="284" fill="#121316">╚</text>
-    <text x="824" y="284" fill="#121316">╩</text>
-    <text x="868" y="284" fill="#24272D">║</text>
-    <text x="10" y="302" fill="#1E2025">╗</text>
-    <text x="32" y="302" fill="#1A1B1F">╣</text>
-    <text x="76" y="302" fill="#121316">+</text>
-    <text x="142" y="302" fill="#121316">+</text>
-    <text x="164" y="302" fill="#121316">─</text>
-    <text x="186" y="302" fill="#121316">─</text>
-    <text x="208" y="302" fill="#121316">+</text>
-    <text x="296" y="302" fill="#121316">║</text>
-    <text x="406" y="302" fill="#121316">│</text>
-    <text x="450" y="302" fill="#121316">│</text>
-    <text x="516" y="302" fill="#121316">╚</text>
-    <text x="670" y="302" fill="#121316">│</text>
-    <text x="736" y="302" fill="#121316">║</text>
-    <text x="780" y="302" fill="#121316">┼</text>
-    <text x="802" y="302" fill="#121316">│</text>
-    <text x="846" y="302" fill="#121316">╠</text>
-    <text x="868" y="302" fill="#1E2025">─</text>
-    <text x="10" y="320" fill="#24272D">┼</text>
-    <text x="32" y="320" fill="#24272D">│</text>
-    <text x="98" y="320" fill="#121316">╣</text>
-    <text x="142" y="320" fill="#121316">═</text>
-    <text x="318" y="320" fill="#121316">╠</text>
-    <text x="362" y="320" fill="#121316">╦</text>
-    <text x="516" y="320" fill="#121316">─</text>
-    <text x="626" y="320" fill="#121316">╩</text>
-    <text x="736" y="320" fill="#121316">╩</text>
-    <text x="780" y="320" fill="#121316">╗</text>
-    <text x="846" y="320" fill="#121316">│</text>
-    <text x="868" y="320" fill="#1E2025">╔</text>
-    <text x="10" y="338" fill="#1E2025">╝</text>
-    <text x="32" y="338" fill="#1A1B1F">┼</text>
-    <text x="54" y="338" fill="#121316">┼</text>
-    <text x="120" y="338" fill="#121316">═</text>
-    <text x="252" y="338" fill="#121316">╩</text>
-    <text x="274" y="338" fill="#121316">╚</text>
-    <text x="362" y="338" fill="#121316">╣</text>
-    <text x="384" y="338" fill="#121316">╠</text>
-    <text x="450" y="338" fill="#121316">┼</text>
-    <text x="516" y="338" fill="#121316">┼</text>
-    <text x="560" y="338" fill="#121316">┼</text>
-    <text x="648" y="338" fill="#121316">+</text>
-    <text x="692" y="338" fill="#121316">╦</text>
-    <text x="868" y="338" fill="#1A1B1F">│</text>
-    <text x="10" y="356" fill="#1E2025">╦</text>
-    <text x="32" y="356" fill="#24272D">║</text>
-    <text x="54" y="356" fill="#121316">╚</text>
-    <text x="230" y="356" fill="#121316">╠</text>
-    <text x="252" y="356" fill="#121316">╝</text>
-    <text x="296" y="356" fill="#121316">╚</text>
-    <text x="318" y="356" fill="#121316">┼</text>
-    <text x="340" y="356" fill="#121316">╗</text>
-    <text x="406" y="356" fill="#121316">╣</text>
-    <text x="472" y="356" fill="#121316">+</text>
-    <text x="538" y="356" fill="#121316">+</text>
-    <text x="560" y="356" fill="#121316">═</text>
-    <text x="604" y="356" fill="#121316">│</text>
-    <text x="758" y="356" fill="#121316">│</text>
-    <text x="802" y="356" fill="#121316">═</text>
-    <text x="868" y="356" fill="#1E2025">╩</text>
-    <text x="10" y="374" fill="#1E2025">╦</text>
-    <text x="32" y="374" fill="#24272D">+</text>
-    <text x="54" y="374" fill="#1A1B1F">╝</text>
-    <text x="76" y="374" fill="#1A1B1F">╩</text>
-    <text x="98" y="374" fill="#1A1B1F">╠</text>
-    <text x="120" y="374" fill="#24272D">╦</text>
-    <text x="142" y="374" fill="#24272D">╝</text>
-    <text x="164" y="374" fill="#24272D">║</text>
-    <text x="186" y="374" fill="#24272D">═</text>
-    <text x="208" y="374" fill="#1E2025">+</text>
-    <text x="230" y="374" fill="#1E2025">─</text>
-    <text x="252" y="374" fill="#1E2025">╩</text>
-    <text x="274" y="374" fill="#1A1B1F">═</text>
-    <text x="296" y="374" fill="#1A1B1F">╔</text>
-    <text x="318" y="374" fill="#1E2025">╚</text>
-    <text x="340" y="374" fill="#1A1B1F">═</text>
-    <text x="362" y="374" fill="#24272D">║</text>
-    <text x="384" y="374" fill="#1E2025">╗</text>
-    <text x="406" y="374" fill="#1E2025">╠</text>
-    <text x="428" y="374" fill="#24272D">╩</text>
-    <text x="450" y="374" fill="#24272D">─</text>
-    <text x="472" y="374" fill="#24272D">┼</text>
-    <text x="494" y="374" fill="#24272D">─</text>
-    <text x="516" y="374" fill="#1E2025">╗</text>
-    <text x="538" y="374" fill="#1A1B1F">╩</text>
-    <text x="560" y="374" fill="#1E2025">+</text>
-    <text x="582" y="374" fill="#1E2025">╦</text>
-    <text x="604" y="374" fill="#1A1B1F">╚</text>
-    <text x="626" y="374" fill="#1E2025">─</text>
-    <text x="648" y="374" fill="#1E2025">║</text>
-    <text x="670" y="374" fill="#1A1B1F">╠</text>
-    <text x="692" y="374" fill="#1E2025">+</text>
-    <text x="714" y="374" fill="#24272D">═</text>
-    <text x="736" y="374" fill="#24272D">╝</text>
-    <text x="758" y="374" fill="#1E2025">╩</text>
-    <text x="780" y="374" fill="#1E2025">╔</text>
-    <text x="802" y="374" fill="#1A1B1F">╚</text>
-    <text x="824" y="374" fill="#1E2025">═</text>
-    <text x="846" y="374" fill="#24272D">═</text>
-    <text x="868" y="374" fill="#24272D">║</text>
+        <text class="amb" style="animation-delay:0.00s" x="24" y="18" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:0.14s" x="44" y="18" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:0.28s" x="64" y="18" fill="#22262E">─</text>
+    <text class="amb" style="animation-delay:0.42s" x="84" y="18" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:0.56s" x="104" y="18" fill="#22262E">╔</text>
+    <text class="amb" style="animation-delay:0.70s" x="124" y="18" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:0.84s" x="144" y="18" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:0.98s" x="164" y="18" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:1.12s" x="184" y="18" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:1.26s" x="204" y="18" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:1.40s" x="224" y="18" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:1.54s" x="244" y="18" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:1.68s" x="264" y="18" fill="#282D37">│</text>
+    <text class="amb" style="animation-delay:1.82s" x="284" y="18" fill="#22262E">┼</text>
+    <text class="amb" style="animation-delay:1.96s" x="304" y="18" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:2.10s" x="324" y="18" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:2.24s" x="344" y="18" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:2.38s" x="364" y="18" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:2.52s" x="384" y="18" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:2.66s" x="404" y="18" fill="#22262E">─</text>
+    <text class="amb" style="animation-delay:2.80s" x="424" y="18" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:2.94s" x="444" y="18" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:3.08s" x="464" y="18" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:3.22s" x="484" y="18" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:3.36s" x="504" y="18" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:3.50s" x="524" y="18" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:3.64s" x="544" y="18" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:3.78s" x="564" y="18" fill="#22262E">─</text>
+    <text class="amb" style="animation-delay:3.92s" x="584" y="18" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:4.06s" x="604" y="18" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:4.20s" x="624" y="18" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:4.34s" x="644" y="18" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:4.48s" x="664" y="18" fill="#282D37">╔</text>
+    <text class="amb" style="animation-delay:4.62s" x="684" y="18" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:4.76s" x="704" y="18" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:4.90s" x="724" y="18" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:5.04s" x="744" y="18" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:5.18s" x="764" y="18" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:5.32s" x="784" y="18" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:5.46s" x="804" y="18" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:5.60s" x="824" y="18" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:5.74s" x="844" y="18" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:0.21s" x="24" y="36" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:0.35s" x="44" y="36" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:0.49s" x="64" y="36" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:0.63s" x="84" y="36" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:0.77s" x="104" y="36" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:0.91s" x="124" y="36" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:1.05s" x="144" y="36" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:1.19s" x="164" y="36" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:1.33s" x="184" y="36" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:1.47s" x="204" y="36" fill="#282D37">│</text>
+    <text class="amb" style="animation-delay:1.61s" x="224" y="36" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:1.75s" x="244" y="36" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:1.89s" x="264" y="36" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:2.03s" x="284" y="36" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:2.17s" x="304" y="36" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:2.31s" x="324" y="36" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:2.45s" x="344" y="36" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:2.59s" x="364" y="36" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:2.73s" x="384" y="36" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:2.87s" x="404" y="36" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:3.01s" x="424" y="36" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:3.15s" x="444" y="36" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:3.29s" x="464" y="36" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:3.43s" x="484" y="36" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:3.57s" x="504" y="36" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:3.71s" x="524" y="36" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:3.85s" x="544" y="36" fill="#2F3541">+</text>
+    <text class="amb" style="animation-delay:3.99s" x="564" y="36" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:4.13s" x="584" y="36" fill="#22262E">─</text>
+    <text class="amb" style="animation-delay:4.27s" x="604" y="36" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:4.41s" x="624" y="36" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:4.55s" x="644" y="36" fill="#22262E">║</text>
+    <text class="amb" style="animation-delay:4.69s" x="664" y="36" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:4.83s" x="684" y="36" fill="#22262E">╦</text>
+    <text class="amb" style="animation-delay:4.97s" x="704" y="36" fill="#22262E">╔</text>
+    <text class="amb" style="animation-delay:5.11s" x="724" y="36" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:5.25s" x="744" y="36" fill="#22262E">╔</text>
+    <text class="amb" style="animation-delay:5.39s" x="764" y="36" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:5.53s" x="784" y="36" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:5.67s" x="804" y="36" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:5.81s" x="824" y="36" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:5.95s" x="844" y="36" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:0.42s" x="24" y="54" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:0.56s" x="44" y="54" fill="#282D37">│</text>
+    <text class="amb" style="animation-delay:0.02s" x="824" y="54" fill="#22262E">┼</text>
+    <text class="amb" style="animation-delay:0.16s" x="844" y="54" fill="#22262E">╦</text>
+    <text class="amb" style="animation-delay:0.63s" x="24" y="72" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:0.77s" x="44" y="72" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:0.23s" x="824" y="72" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:0.37s" x="844" y="72" fill="#282D37">╚</text>
+    <text class="amb" style="animation-delay:0.84s" x="24" y="90" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:0.98s" x="44" y="90" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:0.44s" x="824" y="90" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:0.58s" x="844" y="90" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:1.05s" x="24" y="108" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:1.19s" x="44" y="108" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:0.65s" x="824" y="108" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:0.79s" x="844" y="108" fill="#282D37">│</text>
+    <text class="amb" style="animation-delay:1.26s" x="24" y="126" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:1.40s" x="44" y="126" fill="#282D37">╣</text>
+    <text class="amb" style="animation-delay:0.86s" x="824" y="126" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:1.00s" x="844" y="126" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:1.47s" x="24" y="144" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:1.61s" x="44" y="144" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:1.07s" x="824" y="144" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:1.21s" x="844" y="144" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:1.68s" x="24" y="162" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:1.82s" x="44" y="162" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:1.28s" x="824" y="162" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:1.42s" x="844" y="162" fill="#282D37">╠</text>
+    <text class="amb" style="animation-delay:1.89s" x="24" y="180" fill="#22262E">╗</text>
+    <text class="amb" style="animation-delay:2.03s" x="44" y="180" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:1.49s" x="824" y="180" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:1.63s" x="844" y="180" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:2.10s" x="24" y="198" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:2.24s" x="44" y="198" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:1.70s" x="824" y="198" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:1.84s" x="844" y="198" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:2.31s" x="24" y="216" fill="#282D37">╚</text>
+    <text class="amb" style="animation-delay:2.45s" x="44" y="216" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:1.91s" x="824" y="216" fill="#282D37">│</text>
+    <text class="amb" style="animation-delay:2.05s" x="844" y="216" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:2.52s" x="24" y="234" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:2.66s" x="44" y="234" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:2.12s" x="824" y="234" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:2.26s" x="844" y="234" fill="#2F3541">│</text>
+    <text class="amb" style="animation-delay:2.73s" x="24" y="252" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:2.87s" x="44" y="252" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:2.33s" x="824" y="252" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:2.47s" x="844" y="252" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:2.94s" x="24" y="270" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:3.08s" x="44" y="270" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:2.54s" x="824" y="270" fill="#22262E">╔</text>
+    <text class="amb" style="animation-delay:2.68s" x="844" y="270" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:3.15s" x="24" y="288" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:3.29s" x="44" y="288" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:2.75s" x="824" y="288" fill="#2F3541">│</text>
+    <text class="amb" style="animation-delay:2.89s" x="844" y="288" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:3.36s" x="24" y="306" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:3.50s" x="44" y="306" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:2.96s" x="824" y="306" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:3.10s" x="844" y="306" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:3.57s" x="24" y="324" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:3.71s" x="44" y="324" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:3.17s" x="824" y="324" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:3.31s" x="844" y="324" fill="#282D37">╔</text>
+    <text class="amb" style="animation-delay:3.78s" x="24" y="342" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:3.92s" x="44" y="342" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:3.38s" x="824" y="342" fill="#22262E">┼</text>
+    <text class="amb" style="animation-delay:3.52s" x="844" y="342" fill="#2F3541">+</text>
+    <text class="amb" style="animation-delay:3.99s" x="24" y="360" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:4.13s" x="44" y="360" fill="#282D37">╔</text>
+    <text class="amb" style="animation-delay:3.59s" x="824" y="360" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:3.73s" x="844" y="360" fill="#22262E">┼</text>
+    <text class="amb" style="animation-delay:4.20s" x="24" y="378" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:4.34s" x="44" y="378" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:4.48s" x="64" y="378" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:4.62s" x="84" y="378" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:4.76s" x="104" y="378" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:4.90s" x="124" y="378" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:5.04s" x="144" y="378" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:5.18s" x="164" y="378" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:5.32s" x="184" y="378" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:5.46s" x="204" y="378" fill="#22262E">┼</text>
+    <text class="amb" style="animation-delay:5.60s" x="224" y="378" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:5.74s" x="244" y="378" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:5.88s" x="264" y="378" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:0.02s" x="284" y="378" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:0.16s" x="304" y="378" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:0.30s" x="324" y="378" fill="#282D37">+</text>
+    <text class="amb" style="animation-delay:0.44s" x="344" y="378" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:0.58s" x="364" y="378" fill="#282D37">╔</text>
+    <text class="amb" style="animation-delay:0.72s" x="384" y="378" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:0.86s" x="404" y="378" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:1.00s" x="424" y="378" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:1.14s" x="444" y="378" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:1.28s" x="464" y="378" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:1.42s" x="484" y="378" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:1.56s" x="504" y="378" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:1.70s" x="524" y="378" fill="#22262E">╗</text>
+    <text class="amb" style="animation-delay:1.84s" x="544" y="378" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:1.98s" x="564" y="378" fill="#22262E">╔</text>
+    <text class="amb" style="animation-delay:2.12s" x="584" y="378" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:2.26s" x="604" y="378" fill="#2F3541">+</text>
+    <text class="amb" style="animation-delay:2.40s" x="624" y="378" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:2.54s" x="644" y="378" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:2.68s" x="664" y="378" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:2.82s" x="684" y="378" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:2.96s" x="704" y="378" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:3.10s" x="724" y="378" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:3.24s" x="744" y="378" fill="#2F3541">╠</text>
+    <text class="amb" style="animation-delay:3.38s" x="764" y="378" fill="#2F3541">│</text>
+    <text class="amb" style="animation-delay:3.52s" x="784" y="378" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:3.66s" x="804" y="378" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:3.80s" x="824" y="378" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:3.94s" x="844" y="378" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:4.41s" x="24" y="396" fill="#282D37">╚</text>
+    <text class="amb" style="animation-delay:4.55s" x="44" y="396" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:4.69s" x="64" y="396" fill="#282D37">╠</text>
+    <text class="amb" style="animation-delay:4.83s" x="84" y="396" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:4.97s" x="104" y="396" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:5.11s" x="124" y="396" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:5.25s" x="144" y="396" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:5.39s" x="164" y="396" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:5.53s" x="184" y="396" fill="#282D37">╩</text>
+    <text class="amb" style="animation-delay:5.67s" x="204" y="396" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:5.81s" x="224" y="396" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:5.95s" x="244" y="396" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:0.09s" x="264" y="396" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:0.23s" x="284" y="396" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:0.37s" x="304" y="396" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:0.51s" x="324" y="396" fill="#2F3541">╗</text>
+    <text class="amb" style="animation-delay:0.65s" x="344" y="396" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:0.79s" x="364" y="396" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:0.93s" x="384" y="396" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:1.07s" x="404" y="396" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:1.21s" x="424" y="396" fill="#2F3541">╔</text>
+    <text class="amb" style="animation-delay:1.35s" x="444" y="396" fill="#282D37">╣</text>
+    <text class="amb" style="animation-delay:1.49s" x="464" y="396" fill="#282D37">═</text>
+    <text class="amb" style="animation-delay:1.63s" x="484" y="396" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:1.77s" x="504" y="396" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:1.91s" x="524" y="396" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:2.05s" x="544" y="396" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:2.19s" x="564" y="396" fill="#282D37">─</text>
+    <text class="amb" style="animation-delay:2.33s" x="584" y="396" fill="#2F3541">│</text>
+    <text class="amb" style="animation-delay:2.47s" x="604" y="396" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:2.61s" x="624" y="396" fill="#2F3541">═</text>
+    <text class="amb" style="animation-delay:2.75s" x="644" y="396" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:2.89s" x="664" y="396" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:3.03s" x="684" y="396" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:3.17s" x="704" y="396" fill="#22262E">║</text>
+    <text class="amb" style="animation-delay:3.31s" x="724" y="396" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:3.45s" x="744" y="396" fill="#282D37">╦</text>
+    <text class="amb" style="animation-delay:3.59s" x="764" y="396" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:3.73s" x="784" y="396" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:3.87s" x="804" y="396" fill="#2F3541">─</text>
+    <text class="amb" style="animation-delay:4.01s" x="824" y="396" fill="#282D37">┼</text>
+    <text class="amb" style="animation-delay:4.15s" x="844" y="396" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:4.62s" x="24" y="414" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:4.76s" x="44" y="414" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:4.90s" x="64" y="414" fill="#2F3541">+</text>
+    <text class="amb" style="animation-delay:5.04s" x="84" y="414" fill="#22262E">╗</text>
+    <text class="amb" style="animation-delay:5.18s" x="104" y="414" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:5.32s" x="124" y="414" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:5.46s" x="144" y="414" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:5.60s" x="164" y="414" fill="#22262E">╣</text>
+    <text class="amb" style="animation-delay:5.74s" x="184" y="414" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:5.88s" x="204" y="414" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:0.02s" x="224" y="414" fill="#282D37">║</text>
+    <text class="amb" style="animation-delay:0.16s" x="244" y="414" fill="#282D37">╣</text>
+    <text class="amb" style="animation-delay:0.30s" x="264" y="414" fill="#22262E">╚</text>
+    <text class="amb" style="animation-delay:0.44s" x="284" y="414" fill="#282D37">╣</text>
+    <text class="amb" style="animation-delay:0.58s" x="304" y="414" fill="#2F3541">╚</text>
+    <text class="amb" style="animation-delay:0.72s" x="324" y="414" fill="#2F3541">╣</text>
+    <text class="amb" style="animation-delay:0.86s" x="344" y="414" fill="#22262E">╦</text>
+    <text class="amb" style="animation-delay:1.00s" x="364" y="414" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:1.14s" x="384" y="414" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:1.28s" x="404" y="414" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:1.42s" x="424" y="414" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:1.56s" x="444" y="414" fill="#2F3541">║</text>
+    <text class="amb" style="animation-delay:1.70s" x="464" y="414" fill="#22262E">╩</text>
+    <text class="amb" style="animation-delay:1.84s" x="484" y="414" fill="#2F3541">╩</text>
+    <text class="amb" style="animation-delay:1.98s" x="504" y="414" fill="#282D37">╚</text>
+    <text class="amb" style="animation-delay:2.12s" x="524" y="414" fill="#2F3541">│</text>
+    <text class="amb" style="animation-delay:2.26s" x="544" y="414" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:2.40s" x="564" y="414" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:2.54s" x="584" y="414" fill="#22262E">╠</text>
+    <text class="amb" style="animation-delay:2.68s" x="604" y="414" fill="#282D37">╗</text>
+    <text class="amb" style="animation-delay:2.82s" x="624" y="414" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:2.96s" x="644" y="414" fill="#282D37">╝</text>
+    <text class="amb" style="animation-delay:3.10s" x="664" y="414" fill="#2F3541">╝</text>
+    <text class="amb" style="animation-delay:3.24s" x="684" y="414" fill="#22262E">╝</text>
+    <text class="amb" style="animation-delay:3.38s" x="704" y="414" fill="#282D37">╚</text>
+    <text class="amb" style="animation-delay:3.52s" x="724" y="414" fill="#22262E">═</text>
+    <text class="amb" style="animation-delay:3.66s" x="744" y="414" fill="#2F3541">┼</text>
+    <text class="amb" style="animation-delay:3.80s" x="764" y="414" fill="#22262E">+</text>
+    <text class="amb" style="animation-delay:3.94s" x="784" y="414" fill="#2F3541">╦</text>
+    <text class="amb" style="animation-delay:4.08s" x="804" y="414" fill="#22262E">│</text>
+    <text class="amb" style="animation-delay:4.22s" x="824" y="414" fill="#282D37">╣</text>
+    <text class="amb" style="animation-delay:4.36s" x="844" y="414" fill="#282D37">╚</text>
   </g>
 
-  <!-- Outer Tactical Viewport Corner Reticles -->
-  <g stroke="#333333" stroke-width="1" fill="none">
-    <path d="M8 20 V8 H20"/>
-    <path d="M860 8 H872 V20"/>
-    <path d="M872 370 V382 H860"/>
-    <path d="M20 382 H8 V370"/>
+  <!-- Exterior Shockwave Spark Ionization & Displacement Layer (Occluded behind Hero Plate) -->
+  <g class="matrix">
+        <text class="sp" style="animation-name:spW12;animation-delay:0.03s" x="24" y="18">╩</text>
+    <text class="sp" style="animation-name:spW14;animation-delay:0.05s" x="44" y="18">╚</text>
+    <text class="sp" style="animation-name:spR15;animation-delay:0.09s" x="64" y="18">─</text>
+    <text class="sp" style="animation-name:spR15;animation-delay:0.12s" x="84" y="18">╣</text>
+    <text class="sp" style="animation-name:spW15;animation-delay:0.16s" x="104" y="18">╔</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.20s" x="124" y="18">║</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.24s" x="144" y="18">╣</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.28s" x="164" y="18">─</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.32s" x="184" y="18">╠</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.36s" x="204" y="18">+</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.40s" x="224" y="18">╗</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.44s" x="244" y="18">╚</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.48s" x="264" y="18">│</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.52s" x="284" y="18">┼</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.56s" x="304" y="18">╝</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.60s" x="324" y="18">╔</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.64s" x="344" y="18">═</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.68s" x="364" y="18">╚</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.72s" x="384" y="18">+</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.76s" x="404" y="18">─</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.80s" x="424" y="18">║</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.84s" x="444" y="18">+</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.88s" x="464" y="18">┼</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.92s" x="484" y="18">+</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.96s" x="504" y="18">╝</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.00s" x="524" y="18">─</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.04s" x="544" y="18">╦</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.08s" x="564" y="18">─</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.12s" x="584" y="18">┼</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.16s" x="604" y="18">╩</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.20s" x="624" y="18">╩</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.24s" x="644" y="18">│</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.28s" x="664" y="18">╔</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.35s" x="824" y="18">║</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.34s" x="844" y="18">╚</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.00s" x="24" y="36">╦</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.04s" x="44" y="36">╗</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.08s" x="64" y="36">│</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.12s" x="84" y="36">╗</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.16s" x="104" y="36">╩</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.20s" x="124" y="36">┼</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.24s" x="144" y="36">╠</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.28s" x="164" y="36">╣</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.32s" x="184" y="36">═</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.36s" x="204" y="36">│</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.40s" x="224" y="36">╝</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.44s" x="244" y="36">╗</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.48s" x="264" y="36">─</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.52s" x="284" y="36">╣</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.56s" x="304" y="36">═</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.60s" x="324" y="36">╩</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.64s" x="344" y="36">╗</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.68s" x="364" y="36">╣</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.72s" x="384" y="36">╦</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.76s" x="404" y="36">═</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.80s" x="424" y="36">+</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.84s" x="444" y="36">║</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.88s" x="464" y="36">═</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:0.92s" x="484" y="36">═</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:0.96s" x="504" y="36">╗</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.00s" x="524" y="36">╣</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.04s" x="544" y="36">+</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.08s" x="564" y="36">║</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.12s" x="584" y="36">─</text>
+    <text class="sp" style="animation-name:spR0;animation-delay:1.16s" x="604" y="36">┼</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.20s" x="624" y="36">╠</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.24s" x="644" y="36">║</text>
+    <text class="sp" style="animation-name:spW0;animation-delay:1.28s" x="664" y="36">╔</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.31s" x="824" y="36">║</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.31s" x="844" y="36">║</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.04s" x="24" y="54">╦</text>
+    <text class="sp" style="animation-name:spR2;animation-delay:0.06s" x="44" y="54">│</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.28s" x="824" y="54">┼</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.27s" x="844" y="54">╦</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.08s" x="24" y="72">╔</text>
+    <text class="sp" style="animation-name:spR3;animation-delay:0.09s" x="44" y="72">╩</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.24s" x="824" y="72">╗</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.24s" x="844" y="72">╚</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.11s" x="24" y="90">│</text>
+    <text class="sp" style="animation-name:spW3;animation-delay:0.12s" x="44" y="90">║</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.20s" x="824" y="90">╝</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.20s" x="844" y="90">╩</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.15s" x="24" y="108">╩</text>
+    <text class="sp" style="animation-name:spW3;animation-delay:0.15s" x="44" y="108">╚</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.17s" x="824" y="108">╣</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.16s" x="844" y="108">│</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.18s" x="24" y="126">─</text>
+    <text class="sp" style="animation-name:spR3;animation-delay:0.19s" x="44" y="126">╣</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.13s" x="824" y="126">╝</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.13s" x="844" y="126">╝</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.22s" x="24" y="144">+</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.22s" x="44" y="144">═</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.10s" x="824" y="144">─</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.09s" x="844" y="144">+</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.26s" x="24" y="162">═</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.26s" x="44" y="162">║</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.06s" x="824" y="162">+</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.06s" x="844" y="162">╠</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.29s" x="24" y="180">╗</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.29s" x="44" y="180">+</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:4.02s" x="824" y="180">╚</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:4.02s" x="844" y="180">╠</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.33s" x="24" y="198">┼</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.33s" x="44" y="198">╚</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.99s" x="824" y="198">╩</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.98s" x="844" y="198">─</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.36s" x="24" y="216">╚</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.37s" x="44" y="216">╠</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:3.95s" x="824" y="216">│</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.95s" x="844" y="216">╔</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.40s" x="24" y="234">╩</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.40s" x="44" y="234">║</text>
+    <text class="sp" style="animation-name:spW11;animation-delay:3.92s" x="824" y="234">║</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:3.91s" x="844" y="234">│</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.44s" x="24" y="252">╩</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.44s" x="44" y="252">╩</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.88s" x="824" y="252">─</text>
+    <text class="sp" style="animation-name:spR12;animation-delay:3.88s" x="844" y="252">┼</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.47s" x="24" y="270">╗</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.47s" x="44" y="270">+</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.85s" x="824" y="270">╔</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.84s" x="844" y="270">+</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.51s" x="24" y="288">═</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.51s" x="44" y="288">╠</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.81s" x="824" y="288">│</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.81s" x="844" y="288">╩</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.54s" x="24" y="306">╩</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.55s" x="44" y="306">╗</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.78s" x="824" y="306">┼</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.77s" x="844" y="306">╚</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.58s" x="24" y="324">╝</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.58s" x="44" y="324">╦</text>
+    <text class="sp" style="animation-name:spW11;animation-delay:3.75s" x="824" y="324">╠</text>
+    <text class="sp" style="animation-name:spW12;animation-delay:3.73s" x="844" y="324">╔</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.62s" x="24" y="342">+</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.62s" x="44" y="342">═</text>
+    <text class="sp" style="animation-name:spW11;animation-delay:3.72s" x="824" y="342">┼</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.70s" x="844" y="342">+</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.65s" x="24" y="360">│</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.65s" x="44" y="360">╔</text>
+    <text class="sp" style="animation-name:spR10;animation-delay:3.69s" x="824" y="360">╣</text>
+    <text class="sp" style="animation-name:spR11;animation-delay:3.66s" x="844" y="360">┼</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.69s" x="24" y="378">║</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.69s" x="44" y="378">║</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.69s" x="64" y="378">╦</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.90s" x="204" y="378">┼</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.86s" x="224" y="378">║</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.82s" x="244" y="378">╩</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.78s" x="264" y="378">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.74s" x="284" y="378">╣</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.70s" x="304" y="378">╣</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.66s" x="324" y="378">+</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.62s" x="344" y="378">┼</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.58s" x="364" y="378">╔</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.54s" x="384" y="378">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.50s" x="404" y="378">╩</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.46s" x="424" y="378">─</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.42s" x="444" y="378">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.38s" x="464" y="378">╩</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.34s" x="484" y="378">╩</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.30s" x="504" y="378">╠</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.26s" x="524" y="378">╗</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.22s" x="544" y="378">╠</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.18s" x="564" y="378">╔</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.14s" x="584" y="378">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.10s" x="604" y="378">+</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.06s" x="624" y="378">╔</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.02s" x="644" y="378">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.98s" x="664" y="378">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.94s" x="684" y="378">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.90s" x="704" y="378">─</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.87s" x="724" y="378">┼</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.83s" x="744" y="378">╠</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.79s" x="764" y="378">│</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.75s" x="784" y="378">═</text>
+    <text class="sp" style="animation-name:spR9;animation-delay:3.71s" x="804" y="378">┼</text>
+    <text class="sp" style="animation-name:spW9;animation-delay:3.67s" x="824" y="378">╗</text>
+    <text class="sp" style="animation-name:spW10;animation-delay:3.63s" x="844" y="378">═</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.72s" x="24" y="396">╚</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.73s" x="44" y="396">─</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.73s" x="64" y="396">╠</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.90s" x="204" y="396">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.86s" x="224" y="396">╩</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.82s" x="244" y="396">╗</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.78s" x="264" y="396">╠</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.74s" x="284" y="396">║</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.70s" x="304" y="396">┼</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.66s" x="324" y="396">╗</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.62s" x="344" y="396">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.58s" x="364" y="396">═</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.54s" x="384" y="396">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.50s" x="404" y="396">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.46s" x="424" y="396">╔</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.42s" x="444" y="396">╣</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.38s" x="464" y="396">═</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.34s" x="484" y="396">─</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.30s" x="504" y="396">╦</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.26s" x="524" y="396">╠</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.22s" x="544" y="396">+</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.18s" x="564" y="396">─</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.14s" x="584" y="396">│</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.10s" x="604" y="396">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.06s" x="624" y="396">═</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.02s" x="644" y="396">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.98s" x="664" y="396">─</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.94s" x="684" y="396">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.90s" x="704" y="396">║</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.86s" x="724" y="396">╠</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.82s" x="744" y="396">╦</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.78s" x="764" y="396">╣</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.74s" x="784" y="396">═</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.70s" x="804" y="396">─</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.67s" x="824" y="396">┼</text>
+    <text class="sp" style="animation-name:spR7;animation-delay:3.63s" x="844" y="396">═</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.76s" x="24" y="414">╩</text>
+    <text class="sp" style="animation-name:spW4;animation-delay:0.76s" x="44" y="414">╩</text>
+    <text class="sp" style="animation-name:spR4;animation-delay:0.76s" x="64" y="414">+</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.90s" x="204" y="414">╗</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.86s" x="224" y="414">║</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.82s" x="244" y="414">╣</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.78s" x="264" y="414">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.75s" x="284" y="414">╣</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.71s" x="304" y="414">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.67s" x="324" y="414">╣</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.63s" x="344" y="414">╦</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.59s" x="364" y="414">╦</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.55s" x="384" y="414">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.51s" x="404" y="414">+</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.47s" x="424" y="414">╩</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.43s" x="444" y="414">║</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.39s" x="464" y="414">╩</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.35s" x="484" y="414">╩</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.31s" x="504" y="414">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.27s" x="524" y="414">│</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.23s" x="544" y="414">╠</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.19s" x="564" y="414">╗</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.15s" x="584" y="414">╠</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.11s" x="604" y="414">╗</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:4.07s" x="624" y="414">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:4.03s" x="644" y="414">╝</text>
+    <text class="sp" style="animation-name:spR8;animation-delay:3.99s" x="664" y="414">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.95s" x="684" y="414">╝</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.91s" x="704" y="414">╚</text>
+    <text class="sp" style="animation-name:spW8;animation-delay:3.87s" x="724" y="414">═</text>
+    <text class="sp" style="animation-name:spW7;animation-delay:3.83s" x="744" y="414">┼</text>
+    <text class="sp" style="animation-name:spR7;animation-delay:3.79s" x="764" y="414">+</text>
+    <text class="sp" style="animation-name:spW7;animation-delay:3.75s" x="784" y="414">╦</text>
+    <text class="sp" style="animation-name:spW7;animation-delay:3.71s" x="804" y="414">│</text>
+    <text class="sp" style="animation-name:spW6;animation-delay:3.68s" x="824" y="414">╣</text>
+    <text class="sp" style="animation-name:spW5;animation-delay:3.65s" x="844" y="414">╚</text>
   </g>
-  <rect x="6" y="6" width="3" height="3" fill="#FF0A1E"/>
-  <rect x="871" y="381" width="3" height="3" fill="#FF0A1E"/>
 
-  <!-- Main HUD Plate (0px Radius) -->
-  <rect x="28" y="24" width="824" height="342" fill="#080809" fill-opacity="0.92" stroke="#222222" stroke-width="1"/>
+  <!-- Detonation Epicenter Pips -->
+  <rect class="epi1" x="20" y="30" width="8" height="8" fill="#FFFFFF" stroke="#FF0A1E" stroke-width="1"/>
+  <rect class="epi2" x="852" y="386" width="8" height="8" fill="#FFFFFF" stroke="#FF0A1E" stroke-width="1"/>
+
+  <!-- Tactical Edge Graticules -->
+  <path d="M0 12 H10 M880 12 H870 M0 24 H5 M880 24 H875 M0 36 H5 M880 36 H875 M0 48 H5 M880 48 H875 M0 60 H5 M880 60 H875 M0 72 H10 M880 72 H870 M0 84 H5 M880 84 H875 M0 96 H5 M880 96 H875 M0 108 H5 M880 108 H875 M0 120 H5 M880 120 H875 M0 132 H10 M880 132 H870 M0 144 H5 M880 144 H875 M0 156 H5 M880 156 H875 M0 168 H5 M880 168 H875 M0 180 H5 M880 180 H875 M0 192 H10 M880 192 H870 M0 204 H5 M880 204 H875 M0 216 H5 M880 216 H875 M0 228 H5 M880 228 H875 M0 240 H5 M880 240 H875 M0 252 H10 M880 252 H870 M0 264 H5 M880 264 H875 M0 276 H5 M880 276 H875 M0 288 H5 M880 288 H875 M0 300 H5 M880 300 H875 M0 312 H10 M880 312 H870 M0 324 H5 M880 324 H875 M0 336 H5 M880 336 H875 M0 348 H5 M880 348 H875 M0 360 H5 M880 360 H875 M0 372 H10 M880 372 H870 M0 384 H5 M880 384 H875 M0 396 H5 M880 396 H875 M0 408 H5 M880 408 H875" stroke="#262626" stroke-width="1" fill="none"/>
+  <rect x="0" y="0" width="1" height="424" fill="#141414"/>
+  <rect x="879" y="0" width="1" height="424" fill="#141414"/>
+  <rect class="gtPip" x="0" y="36" width="5" height="10" fill="#FF0A1E"/>
+  <rect class="gtPip" x="875" y="36" width="5" height="10" fill="#FF0A1E"/>
+  <text class="mono" x="15" y="14" font-size="8" letter-spacing="1.2" fill="#444444">┼</text>
+  <text class="mono" x="865" y="14" text-anchor="end" font-size="8" letter-spacing="1.2" fill="#444444">┼</text>
+  <text class="mono" x="15" y="416" font-size="8" letter-spacing="1.2" fill="#444444">┼</text>
+  <text class="mono" x="865" y="416" text-anchor="end" font-size="8" letter-spacing="1.2" fill="#444444">┼</text>
+
+  <!-- Main Hero HUD Plate (0px Radius, Solid Shielded Cavity) -->
+  <rect x="58" y="42" width="764" height="340" fill="#070708" fill-opacity="0.95" stroke="#222222" stroke-width="1"/>
+
+  <!-- Shielded Interior Ghost ASCII Matrix -->
+  <g class="matrix">
+        <text x="64" y="54" fill="#14161B">║</text>
+    <text x="164" y="54" fill="#14161B">╩</text>
+    <text x="224" y="54" fill="#14161B">║</text>
+    <text x="264" y="54" fill="#14161B">┼</text>
+    <text x="344" y="54" fill="#14161B">═</text>
+    <text x="464" y="54" fill="#14161B">╔</text>
+    <text x="604" y="54" fill="#14161B">╠</text>
+    <text x="664" y="54" fill="#14161B">╣</text>
+    <text x="684" y="54" fill="#14161B">╝</text>
+    <text x="124" y="72" fill="#14161B">┼</text>
+    <text x="184" y="72" fill="#14161B">═</text>
+    <text x="224" y="72" fill="#14161B">═</text>
+    <text x="424" y="72" fill="#14161B">╩</text>
+    <text x="584" y="72" fill="#14161B">+</text>
+    <text x="624" y="72" fill="#14161B">╚</text>
+    <text x="724" y="72" fill="#14161B">╣</text>
+    <text x="784" y="72" fill="#14161B">╣</text>
+    <text x="124" y="90" fill="#14161B">─</text>
+    <text x="184" y="90" fill="#14161B">┼</text>
+    <text x="284" y="90" fill="#14161B">╚</text>
+    <text x="304" y="90" fill="#14161B">─</text>
+    <text x="324" y="90" fill="#14161B">+</text>
+    <text x="424" y="90" fill="#14161B">║</text>
+    <text x="564" y="90" fill="#14161B">╔</text>
+    <text x="584" y="90" fill="#14161B">╚</text>
+    <text x="604" y="90" fill="#14161B">╚</text>
+    <text x="684" y="90" fill="#14161B">╣</text>
+    <text x="704" y="90" fill="#14161B">╦</text>
+    <text x="104" y="108" fill="#14161B">╗</text>
+    <text x="204" y="108" fill="#14161B">+</text>
+    <text x="364" y="108" fill="#14161B">╩</text>
+    <text x="484" y="108" fill="#14161B">╗</text>
+    <text x="704" y="108" fill="#14161B">║</text>
+    <text x="764" y="108" fill="#14161B">+</text>
+    <text x="244" y="126" fill="#14161B">═</text>
+    <text x="344" y="126" fill="#14161B">┼</text>
+    <text x="404" y="126" fill="#14161B">─</text>
+    <text x="444" y="126" fill="#14161B">╠</text>
+    <text x="704" y="126" fill="#14161B">╣</text>
+    <text x="744" y="126" fill="#14161B">╩</text>
+    <text x="64" y="144" fill="#14161B">╣</text>
+    <text x="124" y="144" fill="#14161B">╩</text>
+    <text x="184" y="144" fill="#14161B">╦</text>
+    <text x="344" y="144" fill="#14161B">╚</text>
+    <text x="424" y="144" fill="#14161B">─</text>
+    <text x="524" y="144" fill="#14161B">│</text>
+    <text x="724" y="144" fill="#14161B">┼</text>
+    <text x="104" y="162" fill="#14161B">╝</text>
+    <text x="324" y="162" fill="#14161B">╔</text>
+    <text x="524" y="162" fill="#14161B">╝</text>
+    <text x="564" y="162" fill="#14161B">─</text>
+    <text x="664" y="162" fill="#14161B">+</text>
+    <text x="704" y="162" fill="#14161B">╚</text>
+    <text x="724" y="162" fill="#14161B">╣</text>
+    <text x="104" y="180" fill="#14161B">╩</text>
+    <text x="144" y="180" fill="#14161B">╚</text>
+    <text x="164" y="180" fill="#14161B">║</text>
+    <text x="344" y="180" fill="#14161B">─</text>
+    <text x="404" y="180" fill="#14161B">═</text>
+    <text x="444" y="180" fill="#14161B">╗</text>
+    <text x="544" y="180" fill="#14161B">╠</text>
+    <text x="684" y="180" fill="#14161B">+</text>
+    <text x="704" y="180" fill="#14161B">╔</text>
+    <text x="144" y="198" fill="#14161B">╦</text>
+    <text x="164" y="198" fill="#14161B">│</text>
+    <text x="204" y="198" fill="#14161B">╚</text>
+    <text x="304" y="198" fill="#14161B">╩</text>
+    <text x="624" y="198" fill="#14161B">╣</text>
+    <text x="724" y="198" fill="#14161B">─</text>
+    <text x="744" y="198" fill="#14161B">╣</text>
+    <text x="764" y="198" fill="#14161B">┼</text>
+    <text x="184" y="216" fill="#14161B">+</text>
+    <text x="604" y="216" fill="#14161B">╠</text>
+    <text x="624" y="216" fill="#14161B">╠</text>
+    <text x="104" y="234" fill="#14161B">╠</text>
+    <text x="244" y="234" fill="#14161B">╗</text>
+    <text x="324" y="234" fill="#14161B">╦</text>
+    <text x="664" y="234" fill="#14161B">╚</text>
+    <text x="104" y="252" fill="#14161B">╗</text>
+    <text x="144" y="252" fill="#14161B">┼</text>
+    <text x="544" y="252" fill="#14161B">╝</text>
+    <text x="704" y="252" fill="#14161B">═</text>
+    <text x="744" y="252" fill="#14161B">╠</text>
+    <text x="64" y="270" fill="#14161B">╚</text>
+    <text x="284" y="270" fill="#14161B">╔</text>
+    <text x="344" y="270" fill="#14161B">║</text>
+    <text x="424" y="270" fill="#14161B">│</text>
+    <text x="444" y="270" fill="#14161B">╦</text>
+    <text x="504" y="270" fill="#14161B">│</text>
+    <text x="544" y="270" fill="#14161B">╗</text>
+    <text x="644" y="270" fill="#14161B">╣</text>
+    <text x="704" y="270" fill="#14161B">╦</text>
+    <text x="744" y="270" fill="#14161B">╦</text>
+    <text x="84" y="288" fill="#14161B">═</text>
+    <text x="424" y="288" fill="#14161B">╠</text>
+    <text x="444" y="288" fill="#14161B">+</text>
+    <text x="464" y="288" fill="#14161B">┼</text>
+    <text x="624" y="288" fill="#14161B">─</text>
+    <text x="664" y="288" fill="#14161B">╝</text>
+    <text x="724" y="288" fill="#14161B">+</text>
+    <text x="84" y="306" fill="#14161B">╝</text>
+    <text x="104" y="306" fill="#14161B">+</text>
+    <text x="164" y="306" fill="#14161B">╔</text>
+    <text x="284" y="306" fill="#14161B">╔</text>
+    <text x="324" y="306" fill="#14161B">╩</text>
+    <text x="524" y="306" fill="#14161B">╦</text>
+    <text x="604" y="306" fill="#14161B">╝</text>
+    <text x="644" y="306" fill="#14161B">╗</text>
+    <text x="744" y="306" fill="#14161B">─</text>
+    <text x="64" y="324" fill="#14161B">╝</text>
+    <text x="84" y="324" fill="#14161B">+</text>
+    <text x="124" y="324" fill="#14161B">╣</text>
+    <text x="184" y="324" fill="#14161B">│</text>
+    <text x="304" y="324" fill="#14161B">║</text>
+    <text x="324" y="324" fill="#14161B">╚</text>
+    <text x="344" y="324" fill="#14161B">╦</text>
+    <text x="524" y="324" fill="#14161B">╠</text>
+    <text x="624" y="324" fill="#14161B">╠</text>
+    <text x="684" y="324" fill="#14161B">+</text>
+    <text x="184" y="342" fill="#14161B">╦</text>
+    <text x="324" y="342" fill="#14161B">╝</text>
+    <text x="344" y="342" fill="#14161B">╩</text>
+    <text x="404" y="342" fill="#14161B">┼</text>
+    <text x="484" y="342" fill="#14161B">+</text>
+    <text x="544" y="342" fill="#14161B">╣</text>
+    <text x="584" y="342" fill="#14161B">╝</text>
+    <text x="604" y="342" fill="#14161B">╚</text>
+    <text x="684" y="342" fill="#14161B">╗</text>
+    <text x="764" y="342" fill="#14161B">╣</text>
+    <text x="804" y="342" fill="#14161B">╦</text>
+    <text x="184" y="360" fill="#14161B">+</text>
+    <text x="424" y="360" fill="#14161B">╚</text>
+    <text x="464" y="360" fill="#14161B">╣</text>
+    <text x="484" y="360" fill="#14161B">┼</text>
+    <text x="544" y="360" fill="#14161B">┼</text>
+    <text x="684" y="360" fill="#14161B">╗</text>
+    <text x="724" y="360" fill="#14161B">+</text>
+    <text x="764" y="360" fill="#14161B">╦</text>
+    <text x="784" y="360" fill="#14161B">═</text>
+  </g>
+
+  <!-- Synchronized Perimeter Hull Absorption Flares -->
+    <rect class="flare" style="animation-delay:0.16s" x="58.0" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.09s" x="57" y="42.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:5.10s" x="58.0" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.26s" x="821" y="42.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.35s" x="153.5" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.16s" x="57" y="84.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.91s" x="153.5" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.17s" x="821" y="84.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.55s" x="249.0" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.24s" x="57" y="127.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.72s" x="249.0" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.09s" x="821" y="127.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.74s" x="344.5" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.32s" x="57" y="169.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.53s" x="344.5" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.00s" x="821" y="169.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.93s" x="440.0" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.40s" x="57" y="212.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.34s" x="440.0" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.92s" x="821" y="212.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:1.12s" x="535.5" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.49s" x="57" y="254.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:4.15s" x="535.5" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.84s" x="821" y="254.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:1.31s" x="631.0" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.57s" x="57" y="297.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.95s" x="631.0" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.76s" x="821" y="297.0" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:1.50s" x="726.5" y="41" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:0.66s" x="57" y="339.5" width="2" height="40.5" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.76s" x="726.5" y="381" width="93.5" height="2" fill="#FFFFFF"/>
+  <rect class="flare" style="animation-delay:3.69s" x="821" y="339.5" width="2" height="40.5" fill="#FFFFFF"/>
+
+  <!-- Continuous Crimson Perimeter Laser Orbit -->
+  <rect class="borderLaser" x="58" y="42" width="764" height="340" fill="none" stroke="#FF0A1E" stroke-width="1.5" stroke-dasharray="92 2116"/>
 
   <!-- 4 Asymmetric Corner L-Brackets -->
   <g stroke-width="1.5" fill="none">
-    <path d="M28 52 V24 H56" stroke="#FFFFFF"/>
-    <path d="M824 24 H852 V46" stroke="#FF0A1E"/>
-    <path d="M852 338 V366 H824" stroke="#FFFFFF"/>
-    <path d="M50 366 H28 V344" stroke="#FF0A1E"/>
+    <path d="M58 70 V42 H86" stroke="#FFFFFF"/>
+    <path d="M794 42 H822 V64" stroke="#FF0A1E"/>
+    <path d="M822 354 V382 H794" stroke="#FFFFFF"/>
+    <path d="M80 382 H58 V360" stroke="#FF0A1E"/>
   </g>
 
   <!-- Subtle Horizontal Scanline Sweep -->
-  <rect class="scanline" x="29" y="0" width="822" height="1" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect class="scanline" x="59" y="0" width="762" height="1" fill="#FFFFFF" fill-opacity="0.35"/>
 
   <!-- Top Header Bar -->
-  <rect x="29" y="25" width="822" height="41" fill="#0D0D0D" fill-opacity="0.72"/>
-  <rect x="28" y="66" width="824" height="1" fill="#1C1C1C"/>
+  <rect x="59" y="43" width="762" height="41" fill="#0D0D0D" fill-opacity="0.82"/>
+  <rect x="58" y="84" width="764" height="1" fill="#1C1C1C"/>
 
-  <!-- Header Left: Pulsing Crimson Pip + IDENT // 001 -->
-  <rect class="pip" x="48" y="43" width="5" height="5" fill="#FF0A1E"/>
-  <text class="mono" x="62" y="49" font-size="10" font-weight="600" letter-spacing="2" fill="#888888">IDENT // 001</text>
-  <text class="mono" x="168" y="49" font-size="10" fill="#333333">—</text>
-  <text class="mono" x="184" y="49" font-size="9.5" letter-spacing="1.8" fill="#666666">AKA // NEX</text>
+  <!-- Header Left -->
+  <rect class="pip" x="78" y="61" width="5" height="5" fill="#FF0A1E"/>
+  <text class="mono" x="92" y="67" font-size="10" font-weight="600" letter-spacing="2" fill="#888888">IDENT // 001</text>
+  <text class="mono" x="198" y="67" font-size="10" fill="#333333">—</text>
+  <text class="mono" x="214" y="67" font-size="9.5" letter-spacing="1.8" fill="#666666">AKA // NEX</text>
 
-  <!-- Header Right: [ACT: 01] & Window Glyph -->
-  <text class="mono" x="720" y="49" font-size="9" letter-spacing="1.5" fill="#FF4D5E">[ACT: 01]</text>
-  <rect x="786" y="36" width="46" height="19" fill="#050505" stroke="#2A2A2A" stroke-width="1"/>
-  <text class="mono" x="809" y="49" text-anchor="middle" font-size="9.5" fill="#777777">[ — ]</text>
+  <!-- Header Right -->
+  <text class="mono" x="700" y="67" font-size="9" letter-spacing="1.5" fill="#FF4D5E">[ACT: 01]</text>
+  <rect x="760" y="54" width="44" height="19" fill="#050505" stroke="#2A2A2A" stroke-width="1"/>
+  <text class="mono" x="782" y="67" text-anchor="middle" font-size="9.5" fill="#777777">[ — ]</text>
 
   <!-- Headline Block -->
-  <text class="mono" x="58" y="138" font-size="48" font-weight="700" letter-spacing="7" fill="#FFFFFF">JESWIN</text>
+  <text class="mono" x="88" y="156" font-size="46" font-weight="700" letter-spacing="7" fill="#FFFFFF">JESWIN</text>
 
   <!-- Role Subtitle -->
-  <rect x="58" y="160" width="22" height="1" fill="#FF0A1E"/>
-  <text class="mono" x="90" y="164" font-size="11" letter-spacing="2.4" fill="#9A9A9A">CREATIVE DEVELOPER // INTERFACE SYSTEMS</text>
+  <rect x="88" y="178" width="22" height="1" fill="#FF0A1E"/>
+  <text class="mono" x="120" y="182" font-size="10.5" letter-spacing="2.2" fill="#9A9A9A">CREATIVE DEVELOPER // INTERFACE SYSTEMS</text>
 
   <!-- Frameless Horizon Rail -->
-  <rect x="58" y="192" width="764" height="1" fill="#222222"/>
-  <rect x="58" y="192" width="175" height="1" fill="#FF0A1E"/>
-  <rect x="118" y="190" width="5" height="5" fill="#FF0A1E"/>
+  <rect x="88" y="210" width="704" height="1" fill="#222222"/>
+  <rect x="88" y="210" width="168" height="1" fill="#FF0A1E"/>
+  <rect x="148" y="208" width="5" height="5" fill="#FF0A1E"/>
 
   <!-- Profile Brief -->
-  <text class="mono" x="58" y="220" font-size="9" letter-spacing="2.4" fill="#666666">PROFILE // BRIEF</text>
-  <text class="mono" x="58" y="246" font-size="12.5" letter-spacing="0.4" fill="#9A9A9A">I design and build hard-edged interfaces where engineering meets cinema — real-time 3D,</text>
-  <text class="mono" x="58" y="268" font-size="12.5" letter-spacing="0.4" fill="#9A9A9A">motion systems and tactical HUD language in the browser. Every pixel is deliberate:</text>
-  <text class="mono" x="58" y="290" font-size="12.5" letter-spacing="0.4" fill="#9A9A9A">monochrome surfaces, hairline borders and a single crimson signal.</text>
+  <text class="mono" x="88" y="237" font-size="9" letter-spacing="2.4" fill="#666666">PROFILE // BRIEF</text>
+  <text class="mono" x="88" y="262" font-size="11.5" letter-spacing="0.3" fill="#9A9A9A">I design and build hard-edged interfaces where engineering meets cinema —</text>
+  <text class="mono" x="88" y="282" font-size="11.5" letter-spacing="0.3" fill="#9A9A9A">real-time 3D, motion systems and tactical HUD language in the browser.</text>
+  <text class="mono" x="88" y="302" font-size="11.5" letter-spacing="0.3" fill="#9A9A9A">Monochrome surfaces, hairline borders and a single crimson signal.</text>
 
-  <!-- Footer Telemetry Strip -->
-  <rect x="58" y="316" width="764" height="1" fill="#1C1C1C"/>
-  <g class="mono" font-size="9.5" letter-spacing="1.6">
-    <text x="58" y="341" fill="#666666">STATUS:</text>
-    <text x="116" y="341" font-weight="600" fill="#FF4D5E">AVAILABLE</text>
-    <text x="206" y="341" fill="#262626">|</text>
-    <text x="224" y="341" fill="#666666">FOCUS:</text>
-    <text x="276" y="341" fill="#BBBBBB">WEBGL / UI / SYSTEMS</text>
-    <text x="462" y="341" fill="#262626">|</text>
-    <text x="480" y="341" fill="#666666">OS:</text>
-    <text x="508" y="341" fill="#BBBBBB">ARCH LINUX</text>
-    <text x="614" y="341" fill="#262626">|</text>
-    <text x="632" y="341" fill="#666666">LOC:</text>
-    <text x="668" y="341" fill="#BBBBBB">EARTH</text>
+  <!-- Live Telemetry Footer Strip -->
+  <rect x="88" y="332" width="704" height="1" fill="#1C1C1C"/>
+  <g class="mono" font-size="9" letter-spacing="1.2">
+    <text x="88" y="357"><tspan fill="#666666">STATUS: </tspan><tspan font-weight="600" fill="#FF4D5E">AVAILABLE</tspan></text>
+    <text x="222" y="357" fill="#262626">|</text>
+    <text x="236" y="357"><tspan fill="#666666">COMMITS: </tspan><tspan fill="#FFFFFF">348</tspan></text>
+    <text x="344" y="357" fill="#262626">|</text>
+    <text x="358" y="357"><tspan fill="#666666">REPOS: </tspan><tspan fill="#FFFFFF">64</tspan></text>
+    <text x="440" y="357" fill="#262626">|</text>
+    <text x="454" y="357"><tspan fill="#666666">STARS: </tspan><tspan fill="#FFFFFF">3</tspan></text>
+    <text x="526" y="357" fill="#262626">|</text>
+    <text x="540" y="357"><tspan fill="#666666">TOP: </tspan><tspan fill="#CCCCCC">TYPESCRIPT</tspan></text>
+    <text x="792" y="357" text-anchor="end" fill="#FF4D5E">[LIVE]</text>
   </g>
 </svg>

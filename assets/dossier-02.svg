@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434 176" width="434" height="176" role="img" aria-label="DOSSIER // 02 — STARK-HUD-PORTFOLIO">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .matrix { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; user-select: none; }
+    .pip { animation: starkPip 2.2s ease-in-out infinite; }
+    .amb { animation: ambFade 6s ease-in-out infinite; }
+    .trace { animation: bottomSweep 4.8s linear infinite; }
+    @keyframes starkPip { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes ambFade { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes bottomSweep { from { stroke-dashoffset: 434; } to { stroke-dashoffset: -434; } }
+  </style>
+  <rect x="0" y="0" width="434" height="176" fill="#050505"/>
+  <rect x="1" y="1" width="432" height="174" fill="#09090B" stroke="#1E1E1E" stroke-width="1"/>
+
+  <!-- Subtle Ghost Matrix -->
+  <g class="matrix">
+        <text class="amb" style="animation-delay:4.83s" x="56" y="44" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:1.11s" x="140" y="44" fill="#13151A">╚</text>
+    <text class="amb" style="animation-delay:2.23s" x="308" y="44" fill="#13151A">│</text>
+    <text class="amb" style="animation-delay:2.15s" x="84" y="66" fill="#13151A">╚</text>
+    <text class="amb" style="animation-delay:3.26s" x="112" y="66" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:2.32s" x="336" y="66" fill="#13151A">│</text>
+    <text class="amb" style="animation-delay:3.98s" x="364" y="66" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:2.82s" x="28" y="88" fill="#13151A">╗</text>
+    <text class="amb" style="animation-delay:4.22s" x="308" y="88" fill="#13151A">│</text>
+    <text class="amb" style="animation-delay:0.42s" x="56" y="110" fill="#13151A">╔</text>
+    <text class="amb" style="animation-delay:4.66s" x="28" y="132" fill="#13151A">│</text>
+    <text class="amb" style="animation-delay:4.79s" x="112" y="132" fill="#13151A">╚</text>
+    <text class="amb" style="animation-delay:2.74s" x="168" y="132" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:3.40s" x="224" y="132" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:4.69s" x="252" y="132" fill="#13151A">╚</text>
+    <text class="amb" style="animation-delay:1.40s" x="28" y="154" fill="#13151A">╗</text>
+    <text class="amb" style="animation-delay:3.17s" x="56" y="154" fill="#13151A">─</text>
+    <text class="amb" style="animation-delay:1.68s" x="112" y="154" fill="#13151A">╚</text>
+    <text class="amb" style="animation-delay:2.97s" x="168" y="154" fill="#13151A">╝</text>
+    <text class="amb" style="animation-delay:1.10s" x="364" y="154" fill="#13151A">═</text>
+    <text class="amb" style="animation-delay:3.32s" x="392" y="154" fill="#13151A">╗</text>
+  </g>
+
+  <!-- Corner L-Brackets -->
+  <g stroke-width="1.5" fill="none">
+    <path d="M1 19 V1 H19" stroke="#FFFFFF"/>
+    <path d="M415 1 H433 V19" stroke="#FF0A1E"/>
+    <path d="M433 157 V175 H415" stroke="#FFFFFF"/>
+    <path d="M19 175 H1 V157" stroke="#FF0A1E"/>
+  </g>
+
+  <!-- Top Header Strip -->
+  <rect x="2" y="2" width="430" height="30" fill="#0D0D0D" fill-opacity="0.78"/>
+  <rect x="1" y="32" width="432" height="1" fill="#1C1C1C"/>
+  <rect class="pip" style="animation-delay:0.4s" x="14" y="14.5" width="5" height="5" fill="#FF0A1E"/>
+  <text class="mono" x="26" y="20.5" font-size="9" font-weight="600" letter-spacing="1.8" fill="#888888">DOSSIER // 02</text>
+  <text class="mono" x="418" y="20.5" text-anchor="end" font-size="8.5" letter-spacing="1.4" fill="#666666">TYPESCRIPT  [★ 0]</text>
+
+  <!-- Title & Crimson Rule -->
+  <text class="mono" x="20" y="64" font-size="16" font-weight="700" letter-spacing="2.2" fill="#FFFFFF">STARK-HUD-PORTFOLIO</text>
+  <rect x="20" y="73" width="44" height="1.5" fill="#FF0A1E"/>
+  <rect x="64" y="73.5" width="350" height="1" fill="#1C1C1C"/>
+
+  <!-- Brief -->
+  <text class="mono" x="20" y="98" font-size="10.2" letter-spacing="0.2" fill="#9A9A9A">WebGL Kinetic ASCII Substrate with custom GLSL shaders,</text>
+  <text class="mono" x="20" y="115" font-size="10.2" letter-spacing="0.2" fill="#9A9A9A">obstacle occlusion, and bow-wave physics.</text>
+
+  <!-- Tags & Open Cue -->
+  <rect x="20" y="138" width="84" height="20" fill="#0D0D0D" stroke="#242424" stroke-width="1"/>
+  <text class="mono" x="62.0" y="151.5" text-anchor="middle" font-size="8.5" letter-spacing="1" fill="#CCCCCC">TYPESCRIPT</text>
+  <rect x="110" y="138" width="118" height="20" fill="#0D0D0D" stroke="#242424" stroke-width="1"/>
+  <text class="mono" x="169.0" y="151.5" text-anchor="middle" font-size="8.5" letter-spacing="1" fill="#CCCCCC">THREE.JS / GLSL</text>
+  <rect x="234" y="138" width="45" height="20" fill="#050505" stroke="#FF0A1E" stroke-width="1"/>
+  <text class="mono" x="256.6" y="151.5" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="1" fill="#FF4D5E">LIVE</text>
+  <text class="mono" x="414" y="151.5" text-anchor="end" font-size="9" font-weight="600" letter-spacing="1.4" fill="#FF4D5E">OPEN -&gt;</text>
+
+  <!-- Animated Bottom Horizon Laser -->
+  <line class="trace" style="animation-delay:0.9s" x1="1" y1="175" x2="433" y2="175" stroke="#FF0A1E" stroke-width="1.5" stroke-dasharray="68 366"/>
+</svg>

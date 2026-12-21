@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" width="212" height="44" role="img" aria-label="PORTFOLIO">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect x="0" y="0" width="212" height="44" fill="#050505"/>
+  <rect x="1" y="1" width="210" height="42" fill="#09090B" stroke="#FF0A1E" stroke-width="1"/>
+  <g stroke-width="1.2" fill="none">
+    <path d="M1 10 V1 H10" stroke="#FFFFFF"/>
+    <path d="M202 1 H211 V10" stroke="#FF0A1E"/>
+    <path d="M211 34 V43 H202" stroke="#FFFFFF"/>
+    <path d="M10 43 H1 V34" stroke="#FF0A1E"/>
+  </g>
+  <rect x="12" y="19.5" width="5" height="5" fill="#FF0A1E"/>
+  <text class="mono" x="25" y="16.5" font-size="7.5" letter-spacing="1.6" fill="#FF4D5E">UPLINK // 04</text>
+  <text class="mono" x="25" y="31" font-size="10.2" font-weight="600" letter-spacing="1.4" fill="#FFFFFF">PORTFOLIO</text>
+  <text class="mono" x="200" y="31" text-anchor="end" font-size="9" fill="#FF4D5E">-&gt;</text>
+</svg>
