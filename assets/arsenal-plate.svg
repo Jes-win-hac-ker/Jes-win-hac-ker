@@ -173,23 +173,23 @@
   <rect x="38" y="222" width="804" height="1" fill="#1C1C1C"/>
   <text class="mono" x="38" y="235" font-size="8.2" letter-spacing="1.8" fill="#666666">LIVE TELEMETRY // LANGUAGE DISTRIBUTION (PUBLIC REPOS)</text>
   <rect x="38" y="243" width="804" height="10" fill="#0D0D0D" stroke="#222222" stroke-width="1"/>
-  <rect x="38.0" y="243" width="359.2" height="10" fill="#FF0A1E"/>
+  <rect x="38.0" y="243" width="351.8" height="10" fill="#FF0A1E"/>
   <rect x="38" y="260" width="5" height="5" fill="#FF0A1E"/>
-  <text class="mono" x="48" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">TYPESCRIPT 45%</text>
-  <rect x="397.2" y="243" width="256.6" height="10" fill="#FFFFFF"/>
-  <rect x="397.2" y="243" width="1" height="10" fill="#050505"/>
+  <text class="mono" x="48" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">TYPESCRIPT 44%</text>
+  <rect x="389.8" y="243" width="251.2" height="10" fill="#FFFFFF"/>
+  <rect x="389.8" y="243" width="1" height="10" fill="#050505"/>
   <rect x="157.2" y="260" width="5" height="5" fill="#FFFFFF"/>
-  <text class="mono" x="167.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">HTML 32%</text>
-  <rect x="653.8" y="243" width="85.5" height="10" fill="#888888"/>
-  <rect x="653.8" y="243" width="1" height="10" fill="#050505"/>
+  <text class="mono" x="167.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">HTML 31%</text>
+  <rect x="641.0" y="243" width="100.5" height="10" fill="#888888"/>
+  <rect x="641.0" y="243" width="1" height="10" fill="#050505"/>
   <rect x="253.2" y="260" width="5" height="5" fill="#888888"/>
-  <text class="mono" x="263.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">PYTHON 11%</text>
-  <rect x="739.4" y="243" width="34.2" height="10" fill="#4A4A4A"/>
-  <rect x="739.4" y="243" width="1" height="10" fill="#050505"/>
+  <text class="mono" x="263.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">PYTHON 13%</text>
+  <rect x="741.5" y="243" width="33.5" height="10" fill="#4A4A4A"/>
+  <rect x="741.5" y="243" width="1" height="10" fill="#050505"/>
   <rect x="349.2" y="260" width="5" height="5" fill="#4A4A4A"/>
   <text class="mono" x="359.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">CSS 4%</text>
-  <rect x="773.6" y="243" width="68.4" height="10" fill="#262626"/>
-  <rect x="773.6" y="243" width="1" height="10" fill="#050505"/>
+  <rect x="775.0" y="243" width="67.0" height="10" fill="#262626"/>
+  <rect x="775.0" y="243" width="1" height="10" fill="#050505"/>
   <rect x="445.2" y="260" width="5" height="5" fill="#262626"/>
   <text class="mono" x="455.2" y="265.5" font-size="8.5" letter-spacing="1.2" fill="#BBBBBB">OTHER 8%</text>
 </svg>
