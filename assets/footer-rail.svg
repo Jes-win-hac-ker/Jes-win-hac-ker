@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 44" width="880" height="44" role="img" aria-label="EOF // JES-WIN-HAC-KER">
+  <style>
+    .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .pip { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <rect x="0" y="0" width="880" height="44" fill="#050505"/>
+  <rect x="0" y="0" width="880" height="1" fill="#1C1C1C"/>
+  <!-- Graticule tick marks -->
+  <path d="M40 1 V6 M80 1 V4 M120 1 V6 M160 1 V4 M200 1 V6 M240 1 V4 M280 1 V6 M320 1 V4 M360 1 V6 M400 1 V4 M440 1 V8 M480 1 V4 M520 1 V6 M560 1 V4 M600 1 V6 M640 1 V4 M680 1 V6 M720 1 V4 M760 1 V6 M800 1 V4 M840 1 V6" stroke="#2A2A2A" stroke-width="1" fill="none"/>
+  <rect x="0" y="0" width="120" height="1" fill="#FF0A1E"/>
+  <rect class="pip" x="14" y="21" width="5" height="5" fill="#FF0A1E"/>
+  <text class="mono" x="28" y="27" font-size="9.5" letter-spacing="2" fill="#888888">EOF // JES-WIN-HAC-KER</text>
+  <text class="mono" x="866" y="27" text-anchor="end" font-size="9" letter-spacing="1.8" fill="#666666">STARK HUD SUBSTRATE // 0PX</text>
+</svg>
