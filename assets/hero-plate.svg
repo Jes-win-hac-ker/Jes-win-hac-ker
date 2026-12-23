@@ -884,7 +884,7 @@
   <g class="mono" font-size="9" letter-spacing="1.2">
     <text x="88" y="357"><tspan fill="#666666">STATUS: </tspan><tspan font-weight="600" fill="#FF4D5E">AVAILABLE</tspan></text>
     <text x="222" y="357" fill="#262626">|</text>
-    <text x="236" y="357"><tspan fill="#666666">COMMITS: </tspan><tspan fill="#FFFFFF">359</tspan></text>
+    <text x="236" y="357"><tspan fill="#666666">COMMITS: </tspan><tspan fill="#FFFFFF">361</tspan></text>
     <text x="344" y="357" fill="#262626">|</text>
     <text x="358" y="357"><tspan fill="#666666">REPOS: </tspan><tspan fill="#FFFFFF">64</tspan></text>
     <text x="440" y="357" fill="#262626">|</text>
